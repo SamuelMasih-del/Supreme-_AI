@@ -33,3 +33,23 @@ models/
 *.log
 tmp/
 temp/
+
+# Local backup and migration artifacts
+*.backup
+*.bak
+*.before_auth
+*.history_backup
+*.db
+*_test.py
+*_test.db
+migrate_*.py
+patch_main.py
+inspect_*.py
+fix_*.py
+step*_*.py
+
+# Historical source backups
+database_pre_auth.py
+main.py.backup*
+main.py.backup.py
+*.db.bak-*
