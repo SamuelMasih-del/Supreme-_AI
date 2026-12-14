@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Databases and backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+
+# Large AI models
+models/
+*.litertlm
+*.tflite
+*.task
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
